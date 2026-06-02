@@ -1,4 +1,17 @@
 body {
-    background-color: lightblue
+    background-color: lightblue;
+    text-align: left;
+    font-size: larger;
 }
+
+.block {
+    display: block; 
+    border: 2px solid black;
+    background: rgb(199, 203, 243);
+    padding: 10px;
+    margin-right: 50%;
+    margin-left: 5px;
+    margin-bottom: 20px;
+}
+
 
