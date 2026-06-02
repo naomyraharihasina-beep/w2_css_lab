@@ -28,11 +28,25 @@ body {
     border: 4px solid black;
     background: rgb(199, 203, 243);
     padding: 10px;
-    margin-right: 50%;
+    margin-right: 5%;
     margin-left: 5px;
     margin-bottom: 20px;
+    float: left;
 }
 
 .extra-box {
     display: none;
+}
+
+.final-box {
+    border: 4px solid blue;
+    background-color:aqua;
+    padding: 10px;
+    margin-right: 5px;
+    margin-left: 5%;
+    float: right;
+}
+
+.clearfix {
+    clear: both;
 }
