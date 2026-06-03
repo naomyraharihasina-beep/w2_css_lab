@@ -42,3 +42,35 @@ p {
     font-size: 2rem;
     color: lightblue
 }
+
+/*------*/
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "header header" "content sidebar" "footer footer";
+}
+
+.header {
+    grid: header;
+}
+
+.content {
+    grid: content;
+}
+
+.sidebar {
+    grid: sidebar;
+}
+
+.footer {
+    grid: footer;
+}
+
+.grid-container > div {
+    background-color: #9f9fa0;
+    border: 2px solid #333;
+    padding: 30px;
+    font-size: 1.5rem;
+    text-align: center;
+}
