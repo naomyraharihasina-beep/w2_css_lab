@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aquamarine;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 20px;
+}
+
+h1 {
+    font-weight: 1000;
+    text-align: center;
+}
+
+p {
+    font-size: large;
+    margin-top: 50px;
+}
+
+.container {
+    max-width: 500px;
+    min-height: 600px;
+    margin-top: 50px;
+    padding-top: 15px;
+    margin-inline: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 1rem;
+}
+
+.box {
+    min-width: 100%;
+    min-height: 100px;
+    background-color: black;
+    font-size: 2rem;
+    color: lightblue
+}
